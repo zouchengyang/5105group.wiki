@@ -1,4 +1,4 @@
-Welcome to the 5105group wiki!
+# Welcome to the 5105group wiki!
 
 # Welcome to Our GHG Emissions Calculator Project!
 
