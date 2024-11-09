@@ -17,13 +17,29 @@ By offering two calculation methods and incorporating both local and internation
 
 As a team of dedicated students, we’ve pooled our skills and knowledge to develop this project. After an initial collaborative phase focused on data collection and preprocessing, we have divided into two specialized subgroups, each responsible for critical aspects of the project:
 
-### Subgroup A: 
+### Subgroup A
+
+| Name        | Contact                     |
+|-------------|-----------------------------|
+| Liu Jinyang | @u.nus.edu                  |
+| Zou Chenyang| @u.nus.edu                  |
+| Wang Yuanjia| @u.nus.edu                  |
+| Hong Weicheng| @u.nus.edu                 |
+
+
 Focused on the analytical and computational core, Subgroup A is responsible for building the backbone of the emissions calculator. Key tasks include:
 - **Data Analysis and Calculations**: Developing methodologies to ensure accurate and reliable emissions calculations tailored to the unique characteristics of Singapore's office buildings.
 - **Predictive Model Building**: Creating sophisticated prediction models to estimate emissions, even when detailed activity data is unavailable, thereby broadening the tool’s applicability.
 - **Database Development**: Designing a robust database structure to efficiently store and retrieve emissions data, benchmarks, and other relevant information. Subgroup A ensures the scientific rigor and reliability of the tool, empowering users to make data-informed decisions.
 
-### Subgroup B: 
+### Subgroup B
+| Name        | Contact                     |
+|-------------|-----------------------------|
+|             | @u.nus.edu                  |
+|             | @u.nus.edu                  |
+|             | @u.nus.edu                  |
+|             | @u.nus.edu                  |
+
 Committed to creating an intuitive user experience, Subgroup B is responsible for the front-end development. Their work includes:
 - **User-Friendly Interface Design**: Building an accessible web interface that allows users, regardless of their technical expertise, to easily input data and interpret their emissions results.
 - **Interactive and Engaging Visuals**: Crafting interactive visualizations and dashboards to display emissions data in a clear, insightful way, tailored for different stakeholders such as sustainability teams and management.
