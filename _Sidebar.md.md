@@ -17,7 +17,7 @@
 - [Monte Carlo Simulation for Uncertainty Estimation](./Evaluation-and-Validation#Monte-Carlo-Simulation-for-Uncertainty-Estimation)
 - [User Feedback System and Iterative Improvement](./Evaluation-and-Validation#User-Feedback-System-and-Iterative-Improvement)
 
-## Model Extensions -- Transportation Data
+## Model Extensions -- Transportation & Resource Management
 - [Employee and Business Travel Emissions]
   - [Basic Transportation Emissions Calculator](./Basic-Transportation-Emissions-Calculator)
   - [Real-Time Data-Based Transportation Emissions](./Real-Time-Data-Based-Transportation-Emissions)
