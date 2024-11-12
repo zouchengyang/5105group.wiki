@@ -13,9 +13,9 @@
 - [Sensitivity Analysis](./Sensitivity-Analysis)
 
 ## Evaluation and Validation
-- [Benchmarking and Model Validation](./Evaluation-and-Validation#Benchmarking-and-Model-Validation)
-- [Monte Carlo Simulation for Uncertainty Estimation](./Evaluation-and-Validation#Monte-Carlo-Simulation-for-Uncertainty-Estimation)
-- [User Feedback System and Iterative Improvement](./Evaluation-and-Validation#User-Feedback-System-and-Iterative-Improvement)
+- [Benchmarking and Model Validation](./Benchmarking-and-Model-Validation)
+- [Monte Carlo Simulation for Uncertainty Estimation](./Monte-Carlo-Simulation-for-Uncertainty-Estimation)
+- [User Feedback System and Iterative Improvement](./User-Feedback-System-and-Iterative-Improvement)
 
 ## Model Extensions -- Transportation & Resource Management
 - [Employee and Business Travel Emissions]
