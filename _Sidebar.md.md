@@ -33,15 +33,15 @@
 ## Carbon Footprint Calculator Overview
 
 ## Home Page: Friendly Guidance for Green Sustainability
-- [Visual Design]
-- [User Engagement]
+- [Visual Design](./Visual-Design)
+- [User Engagement](./User-Engagement)
 
 ## Multi-step Interactive Input Interface
-- [Dynamic Sliders]
-- [Modular Design]
+- [Dynamic Sliders](./Dynamic-Sliders)
+- [Modular Design](./Modular-Design)
 
 ## Machine Learning-Driven Carbon Emission Prediction
-- [Prediction Calculator]
-- [Comprehensive User Experience]
+- [Prediction Calculator](./Prediction-Calculator)
+- [Comprehensive User Experience](./Comprehensive-User-Experience)
 
 ## Batch Data Import: File Upload Functionality
