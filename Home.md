@@ -20,9 +20,9 @@ As a team of dedicated students, we’ve pooled our skills and knowledge to deve
 | Name        | Contact                     |
 |-------------|-----------------------------|
 | Liu Jinyang | @u.nus.edu                  |
-| Zou Chenyang| e1352823@u.nus.edu                  |
+| Zou Chenyang| E1352823@u.nus.edu                  |
 | Wang Yuanjia| E1351192@u.nus.edu                  |
-| Hong Weicheng| @u.nus.edu                 |
+| Hong Weicheng| E1352864@u.nus.edu                 |
 
 
 Focused on the analytical and computational core, Subgroup A is responsible for building the backbone of the emissions calculator. Key tasks include:
