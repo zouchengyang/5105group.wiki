@@ -46,3 +46,5 @@ To address diverse user needs, future enhancements include:
 - Enabling **data integration with industry management systems**.
 
 These forward-looking improvements focus on **flexibility and efficiency**, ensuring the feature is adaptable to various user scenarios while continuing to enhance the user experience.
+
+![](https://github.com/zouchengyang/5105group/blob/main/subgroupB/photo/3.png?raw=true)
