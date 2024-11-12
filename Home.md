@@ -33,7 +33,7 @@ Focused on the analytical and computational core, Subgroup A is responsible for 
 ### Subgroup B
 | Name        | Contact                     |
 |-------------|-----------------------------|
-|             | @u.nus.edu                  |
+|      Liang Yuanyuan       | E1351854@u.nus.edu                  |
 |             | @u.nus.edu                  |
 |             | @u.nus.edu                  |
 |             | @u.nus.edu                  |
