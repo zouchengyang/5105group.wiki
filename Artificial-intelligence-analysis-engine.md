@@ -46,4 +46,4 @@ The website leverages an **AI analysis engine** powered by OpenAI to automatical
 
 - Suggestions are **highly practical and actionable**, enabling users to quickly implement measures.  
 - Reflects the principles of **flexibility and efficiency**, helping users achieve emission reduction goals effectively and efficiently.
-
+![](https://github.com/zouchengyang/5105group/blob/main/subgroupB/photo/6.png?raw=true)
