@@ -1,6 +1,5 @@
 # Welcome to 5105 Project!
-# Subgroup A
-# Data Analysis，Model Building and Database Development
+# Subgroup A:Data Analysis，Model Building and Database Development
 
 ## Data Processing and Exploration
 - [Data Sources Collection](./Data-Sources-Collection)
@@ -28,8 +27,7 @@
   - [Procurement Emissions](./Procurement-Emissions)
   - [Waste Emissions](./Waste-Emissions)
 
-# Subgroup B
-# User interface, data visualization and front-end development
+# Subgroup B: User interface, data visualization and front-end development
 
 
 ## Carbon Footprint Calculator Overview
