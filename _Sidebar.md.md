@@ -31,6 +31,7 @@
 
 
 ## Carbon Footprint Calculator Overview
+- [Calculator Introduction](./Calculator-Introduction)
 
 ## Home Page: Friendly Guidance for Green Sustainability
 - [Visual Design](./Visual-Design)
@@ -44,4 +45,5 @@
 - [Prediction Calculator](./Prediction-Calculator)
 - [Comprehensive User Experience](./Comprehensive-User-Experience)
 
-## Batch Data Import: File Upload Functionality
+## Batch Data Import
+- [File Upload Functionality](./File-Upload-Functionality)
