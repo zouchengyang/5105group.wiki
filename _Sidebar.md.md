@@ -1,4 +1,4 @@
-# Navigation
+# Welcome to 5105 Project!
 # Subgroup A
 
 ## Data Processing and Exploration
