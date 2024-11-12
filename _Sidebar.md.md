@@ -33,9 +33,8 @@
 ## Carbon Footprint Calculator Overview
 - [Calculator Introduction](./Calculator-Introduction)
 
-## Friendly Guidance for Green Sustainability (./Friendly-Guidance-for-Green-Sustainability)
-- [Visual Design](./Visual-Design)
-- [User Engagement](./User-Engagement)
+## Friendly Guidance for Green Sustainability 
+- Home page:Friendly-Guidance-for-Green-Sustainability(./Friendly-Guidance-for-Green-Sustainability)
 
 ## Multi-step Interactive Input Interface
 - [Dynamic Sliders](./Dynamic-Sliders)
