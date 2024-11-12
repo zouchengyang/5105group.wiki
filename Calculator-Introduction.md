@@ -1,0 +1,4 @@
+## Calculator Introduction
+The Carbon Footprint Calculator website is an innovative tool designed to help users understand the carbon emissions of office buildings in a scientific and intuitive way and provide personalized emission reduction suggestions. Through advanced user interface design, dynamic data interaction, industry bench-marking and artificial intelligence-driven analysis, the platform transforms complex carbon emission data into simple and easy-to-understand insights, truly realizing the concept of technology empowering environmental protection. 
+
+The design of the platform is highly in line with user habits, using intuitive language and data representation to ensure ease of use (matching the system and the real world). At the same time, this tool takes into account both beginners and professional users, meets different needs through efficient functional paths, and significantly improves interaction efficiency (flexibility and efficiency).
