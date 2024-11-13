@@ -11,7 +11,7 @@ Code: [data_preparation.py](https://github.com/zouchengyang/5105group/blob/main/
 * The data is read from a CSV file (data_clean.csv).
 
 * Features selected:
-**'Primary Property Type - Self Selected',
+***'Primary Property Type - Self Selected',
 **'Largest Property Use Type',
 **'Primary Property Use Type - Gross Floor Area (ft²)',
 **'Year Built',
