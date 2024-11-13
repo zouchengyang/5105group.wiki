@@ -90,7 +90,7 @@ Code: [save_model.py](https://github.com/zouchengyang/5105group/blob/main/Subgro
 
 Function save_model() is used to save the trained model to a file named '[best_rf_model.pkl](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/best_rf_model.pkl.zip)'.
 
-Conclusion
+**Conclusion**
 
 This workflow ensures a consistent and reproducible approach to model training, evaluation, and deployment by always using a predefined set of features and focusing on simplicity and clarity. The Random Forest model was ultimately chosen for its strong performance, and it has been saved and prepared for deployment in applications where greenhouse gas emissions predictions are needed.
 
