@@ -60,7 +60,7 @@ Code: [train_models.py](https://github.com/zouchengyang/5105group/blob/main/Subg
 
 **5. Hyperparameter Tuning**
 
-Hyperparameter tuning is performed using GridSearchCV for both Random Forest and XGBoost to find the optimal parameters.
+Hyperparameter tuning is performed using GridSearchCV for Random Forest to find the optimal parameters.
 
 Code: [perform_grid_search.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/perform_grid_search.py)
 
