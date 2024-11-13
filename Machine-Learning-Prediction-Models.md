@@ -68,7 +68,7 @@ GridSearchCV is used to search over hyperparameter grids for both models, using 
 
 **6. Feature Importance Analysis**
 
-Feature importance is analyzed for the Random Forest and XGBoost models to understand which features have the most impact.
+Feature importance is analyzed for the Random Forest to understand which features have the most impact.
 
 Code: [feature_importance.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/feature_importance.py)
 
