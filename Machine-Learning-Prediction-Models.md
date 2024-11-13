@@ -28,7 +28,7 @@ Code: [data_preparation.py](https://github.com/zouchengyang/5105group/blob/main/
    * 'Weather Normalized Site Natural Gas Intensity (therms/ft²)',
    * 'Water Use (All Water Sources) (kgal)'
 
-* Target variable: GHG Emissions
+* Target variable: 'GHG Emissions'
 
 2. Data Splitting
 
@@ -42,11 +42,11 @@ Code: [split_data.py](https://github.com/zouchengyang/5105group/blob/main/Subgro
 
 Data preprocessing includes imputing missing values and scaling numerical features.
 
-Code: create_preprocessor.py
+Code: [create_preprocessor.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/create_preprocessor.py)
 
-Numerical features are preprocessed with a SimpleImputer (mean strategy) and StandardScaler for scaling.
+* Numerical features are preprocessed with a SimpleImputer (mean strategy) and StandardScaler for scaling.
 
-No categorical features are used in this workflow.
+* No categorical features are used in this workflow.
 
 4. Model Training
 
