@@ -33,10 +33,10 @@ Focused on the analytical and computational core, Subgroup A is responsible for 
 ### Subgroup B
 | Name        | Contact                     |
 |-------------|-----------------------------|
+|      Li Zhuoyang       | E1351476@u.nus.edu                  |
 |      Liang Yuanyuan       | E1351854@u.nus.edu                  |
-|             | @u.nus.edu                  |
-|             | @u.nus.edu                  |
-|             | @u.nus.edu                  |
+|       Ng Qiwen, Alvin      | E1353302@u.nus.edu                  |
+|      You Zuodong       | E1353102@u.nus.edu                  |
 
 Committed to creating an intuitive user experience, Subgroup B is responsible for the front-end development. Their work includes:
 - **User-Friendly Interface Design**: Building an accessible web interface that allows users, regardless of their technical expertise, to easily input data and interpret their emissions results.
