@@ -2,7 +2,7 @@ Overview
 
 This wiki provides a detailed overview of the workflow for training and deploying a machine learning model using Python. The primary goal is to ensure consistency in feature selection and achieve an efficient, reproducible process for model training, evaluation, and deployment. This workflow includes data preparation, model training, hyperparameter tuning, feature importance analysis, and model saving.
 
-1. Data Preparation
+**1. Data Preparation**
 
 The data preparation step involves reading the dataset and selecting relevant features. In this workflow, we use a set of features that have been identified as crucial to predicting the target variable GHG Emissions.
 
@@ -30,7 +30,7 @@ Code: [data_preparation.py](https://github.com/zouchengyang/5105group/blob/main/
 
 * Target variable: 'GHG Emissions'
 
-2. Data Splitting
+**2. Data Splitting**
 
 The dataset is then split into training and testing sets using an 80-20 split.
 
@@ -38,7 +38,7 @@ Code: [split_data.py](https://github.com/zouchengyang/5105group/blob/main/Subgro
 
 * Function split_data() is used to split the features and target variable into training and testing datasets.
 
-3. Preprocessing
+**3. Preprocessing**
 
 Data preprocessing includes imputing missing values and scaling numerical features.
 
