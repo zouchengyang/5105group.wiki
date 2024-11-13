@@ -19,7 +19,7 @@ As a team of dedicated students, we’ve pooled our skills and knowledge to deve
 
 | Name        | Contact                     |
 |-------------|-----------------------------|
-| Liu Jinyang | @u.nus.edu                  |
+| Liu Jinyang | E1352338@u.nus.edu                  |
 | Zou Chenyang| E1352823@u.nus.edu                  |
 | Wang Yuanjia| E1351192@u.nus.edu                  |
 | Hong Weicheng| E1352864@u.nus.edu                 |
