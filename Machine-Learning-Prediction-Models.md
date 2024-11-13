@@ -8,7 +8,7 @@ The data preparation step involves reading the dataset and selecting relevant fe
 
 Code: [data_preparation.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/data_preparation.py)
 
-* The data is read from a CSV file (data_clean.csv).
+* The data is read from a CSV file ([data_clean.csv](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Dataset/data_clean.csv)).
 
 * Features selected:
    * 'Primary Property Type - Self Selected',
