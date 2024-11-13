@@ -28,15 +28,15 @@ Code: [data_preparation.py](https://github.com/zouchengyang/5105group/blob/main/
    * 'Weather Normalized Site Natural Gas Intensity (therms/ft²)',
    * 'Water Use (All Water Sources) (kgal)'
 
-Target variable: GHG Emissions
+* Target variable: GHG Emissions
 
 2. Data Splitting
 
 The dataset is then split into training and testing sets using an 80-20 split.
 
-Code: split_data.py
+Code: [split_data.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/split_data.py)
 
-Function split_data() is used to split the features and target variable into training and testing datasets.
+* Function split_data() is used to split the features and target variable into training and testing datasets.
 
 3. Preprocessing
 
