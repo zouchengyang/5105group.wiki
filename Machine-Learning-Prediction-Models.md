@@ -48,47 +48,47 @@ Code: [create_preprocessor.py](https://github.com/zouchengyang/5105group/blob/ma
 
 * No categorical features are used in this workflow.
 
-4. Model Training
+**4. Model Training**
 
 Four machine learning models are trained: Linear Regression, Decision Tree, Random Forest, and XGBoost.
 
-Code: train_models.py
+Code: [train_models.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/train_models.py)
 
-The function train_models() is used to train and evaluate models using pipelines.
+* The function train_models() is used to train and evaluate models using pipelines.
 
-Models are evaluated using MSE, RMSE, and R² score.
+* Models are evaluated using MSE, RMSE, and R² score.
 
-5. Hyperparameter Tuning
+**5. Hyperparameter Tuning**
 
 Hyperparameter tuning is performed using GridSearchCV for both Random Forest and XGBoost to find the optimal parameters.
 
-Code: perform_grid_search.py
+Code: [perform_grid_search.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/perform_grid_search.py)
 
 GridSearchCV is used to search over hyperparameter grids for both models, using negative mean squared error as the scoring metric.
 
-6. Feature Importance Analysis
+**6. Feature Importance Analysis**
 
 Feature importance is analyzed for the Random Forest and XGBoost models to understand which features have the most impact.
 
-Code: feature_importance.py
+Code: [feature_importance.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/feature_importance.py)
 
-The function get_feature_importance() calculates the importance of each feature in the model.
+* The function get_feature_importance() calculates the importance of each feature in the model.
 
-Note that this analysis is for reference only and does not affect the selected features used in the final model.
+* Note that this analysis is for reference only and does not affect the selected features used in the final model.
 
-7. Model Saving
-
-The best model (Random Forest in this case) is saved as a .pkl file for later use.
-
-Code: save_model.py
-
-Function save_model() is used to save the trained model to a file named 'best_rf_model.pkl'.
-
-8. Final Model Selection and Deployment
+**7. Final Model Selection and Deployment**
 
 Based on the model evaluation metrics (MSE, RMSE, and R² score), Random Forest was chosen as the final model for deployment.
 
 The final model only uses the six selected features that were manually specified: Primary Property Use Type - Gross Floor Area (ft²), Weather Normalized Site Electricity Intensity (kWh/ft²), Weather Normalized Site Natural Gas Intensity (therms/ft²), Site EUI (kBtu/ft²), Latitude, and Longitude.
+
+**8. Model Saving**
+
+The best model (Random Forest in this case) is saved as a .pkl file for later use.
+
+Code: [save_model.py](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/save_model.py)
+
+Function save_model() is used to save the trained model to a file named '[best_rf_model.pkl](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Machine%20Learning%20Models/best_rf_model.pkl.zip)'.
 
 Conclusion
 
