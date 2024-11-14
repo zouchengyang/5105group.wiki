@@ -15,9 +15,9 @@ The provided script validates predicted GHG emissions for various building types
 ![121731432834_ pic](https://github.com/user-attachments/assets/92783048-1715-448d-9088-af5cbd591230)
 
 ### Results
- * Total Folds: 5
-    * Percentage Within Benchmark (Per Fold): 67.15%, 65.41%, 66.86%, 66.57%, 65.12%
-    * Overall Average Percentage Within Benchmark: 66.22%
+ Total Folds: 5
+     Percentage Within Benchmark (Per Fold): 67.15%, 65.41%, 66.86%, 66.57%, 65.12%
+     Overall Average Percentage Within Benchmark: 66.22%
 
 
 
